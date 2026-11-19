@@ -25,5 +25,4 @@ Teknik üretkenliğinin yanı sıra edebiyat, görsel kültür ve dijital anlat�
  * Dijital Manifesto ve Web Sayfaları: Ekim 2026'da GitHub Pages üzerinde kişisel biyografik ve dijital manifesto sayfası yayımlamıştır.
  * Oyun ve Görsel Estetik: Mount & Blade: Warband ve Grand Theft Auto: Vice City oynar; özellikle Vice City'nin görsel estetiğine ilgi duyar.
 Yakın Çevre ve Toplumsal Bağlantılar
-Ailesiyle (annesi ve babasıyla) sportif hedeflerini ve kişisel gelişim adımlarını paylaşır; arkadaşı Özgür Başar Gülsoy ile iletişimini sürdürür. Ayrıca Başkent 153 ve CİMER üzerinden kamusal talepler ve idari başvurular iletmiştir.
-Hangi alanı—örneğin spor/antrenman geçmişini, yazılım ve mühendislik projelerini veya edebi/sanatsal çalışmalarını—daha ayrıntılı incelemek istersin?
+Ailesiyle (annesi ve babasıyla) sportif hedeflerini ve kişisel gelişim adımlarını paylaşır; 
